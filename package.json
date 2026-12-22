@@ -1,0 +1,14 @@
+{
+  "name": "hexawatch-attestations",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "compile": "node compile.mjs",
+    "test": "node test/attestations.test.mjs"
+  },
+  "devDependencies": {
+    "hardhat": "2.22.17",
+    "solc": "0.8.24",
+    "viem": "2.21.0"
+  }
+}
