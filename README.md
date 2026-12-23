@@ -1,8 +1,16 @@
 # hexawatch-attestations
 
-The contract [Hexawatch](https://hexawatch.xyz) will use to record that a scan report existed at a point in time, with its tests.
+The contract [Hexawatch](https://hexawatch.xyz) uses to record that a scan report existed at a point in time, with its tests.
 
-**Status: not deployed to mainnet yet, and not audited.** The contract address will be added here and on the site after deployment.
+**Status: live on Robinhood Chain mainnet since 2026-12-23. Not audited.**
+
+| | |
+|---|---|
+| Chain | Robinhood Chain, chain ID 4663 |
+| Contract | [`0x626F9B7e95065432818e3076d5f734AB9D210480`](https://robinhoodchain.blockscout.com/address/0x626F9B7e95065432818e3076d5f734AB9D210480) |
+| Deployment | [`0xd36f806e…7bc16218`](https://robinhoodchain.blockscout.com/tx/0xd36f806e481161ac8068e8a3ba0aef7a5762013960c23ab15a6154207bc16218) |
+| Attester at deployment | `0xA6328D1093315fE93A59D199Bd323B612230A0e1` |
+| First report recorded | [`0xb6b50172…c4dddd1d`](https://robinhoodchain.blockscout.com/tx/0xb6b50172e363ed48b9c521276876a03ed5e5c28314baacf6a5a7155dc4dddd1d), a scan of hexawatch.xyz |
 
 ## What goes on chain
 
